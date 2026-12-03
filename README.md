@@ -15,6 +15,7 @@ This is the collection of resources we put together during the show and you can 
     - [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
     - [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
     - [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+    - [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) - Avoid precision loss when frontend JavaScript parses large numeric API identifiers.
 - JavaScripts Frameworks
     - [React](https://react.dev/)
     - [Vue](https://vuejs.org/)
